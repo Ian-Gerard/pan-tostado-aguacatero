@@ -24,7 +24,7 @@
 
    - **`ride_demand()`:** Responderá a la pregunta: ¿Cuándo hay mayor demanda de transporte compartido? Después de que el usuario seleccione esta opción, el programa buscará en la matriz la columna con los datos acerca de la demanda de transporte compartido para sacar el promedio por día y enseñárselo al usuario.
 
-8. Para poder llevar a cabo las funciones se necesitan librerías como: `csv`, que lee los archivos y los convierte en una estructura de listas; `statistic`, para calcular promedios; la librería `math` para cualquier ecuación matemática y `collections`, que ayuda a organizar los grupos por secciones.
+8. Para poder llevar a cabo las funciones se necesitan librerías como: `csv`, que lee los archivos y los convierte en una estructura de listas; `statistics`, para calcular promedios; la librería `math` para cualquier ecuación matemática y `collections`, que ayuda a organizar los grupos por secciones.
 
 9. Antes de activar las funciones sería indispensable revisar que los CSV introducidos por el usuario contengan todos los campos para completar las listas que se necesitan.
 
