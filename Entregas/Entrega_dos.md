@@ -57,3 +57,11 @@
 | `main()` | Opción: "z" | Muestra un mensaje de "Opción inválida" y vuelve a mostrar el menú. |
 | `main()` | Opción: "e" (EXIT) | Muestra el mensaje "Vuelva Pronto" y termina el programa. |
 | Validación del CSV | Archivo sin una columna requerida | Muestra un mensaje indicando qué columna falta y evita ejecutar las funciones. |
+
+## 3. Reflexión sobre lo aprendido
+
+A través de este proyecto aprendimos cómo utilizar un conjunto de datos para identificar patrones y obtener información útil mediante la programación. Comprendimos la importancia de organizar y analizar los datos antes de realizar cualquier operación, así como la manera en que Python nos permite trabajar con archivos CSV, matrices y funciones para procesar información.
+
+También identificamos la importancia de utilizar estructuras de control, ciclos y validaciones para que el programa pueda responder correctamente a las diferentes entradas del usuario. Además, aprendimos que las gráficas facilitan la interpretación de los resultados y permiten presentar la información de una manera más comprensible.
+
+Finalmente, este proyecto nos permitió relacionar los conocimientos de programación con una situación real, como el análisis del tráfico y los accidentes, y comprender cómo los datos pueden utilizarse para identificar comportamientos y facilitar la toma de decisiones.
