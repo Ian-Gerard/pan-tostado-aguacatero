@@ -94,4 +94,25 @@ def ride_demand(m):
             print('No hay datos para ese dia')
         else:
             print(f'{dia}: Mayor demanda a las {valores.index(mayor)}:00, promedio {mayor:.2f}')
-            
+
+
+# Genera dos graficas de los promedios de trafico.
+def graficas(m):
+    print("Entrando a la funcion graficas")
+    DIAS = ['Lunes', 'Martes', 'Miercoles', 'Jueves', 'Viernes', 'Sabado', 'Domingo']
+    horas = list(range(24))
+    valores = promedios(m, 15, horas, 3)
+    plt.figure()
+    plt.bar(horas, valores)
+    plt.xticks(horas)
+    plt.xlabel('Hora')
+    plt.ylabel('Vehiculos por registro')
+    plt.title('Trafico promedio por hora')
+    plt.figure()
+    plt.bar(DIAS, promedios(m, 16, DIAS, 3))
+    plt.xticks(rotation=30)
+    plt.ylabel('Vehiculos por registro')
+    plt.title('Trafico promedio por dia')
+    plt.tight_layout()
+    plt.show()
+

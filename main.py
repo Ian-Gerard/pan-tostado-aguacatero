@@ -40,7 +40,7 @@ def main():
             case "4":
                 dr.ride_demand(m)
             case "5":
-                pass
+                dr.graficas(m)
             case "6":
                 pass
             case "0":
