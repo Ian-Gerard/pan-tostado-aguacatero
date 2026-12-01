@@ -74,3 +74,24 @@ def accident_weather(m):
             if fila[0] == clima:
                 print('Clima seleccionado:')
             print(f'{fila[0]}: {fila[1]} de {fila[2]} registros ({fila[3]:.2f}%)')
+
+#muestra la demanda de transporte por dia y hora.
+def ride_demand(m):
+    DIAS = ['Lunes', 'Martes', 'Miercoles', 'Jueves', 'Viernes', 'Sabado', 'Domingo']
+    print("Lunes, Martes, Miercoles, Jueves, Viernes, Sabado, Domingo")
+    
+    dia = input('Dia de la semana: ').strip().capitalize()
+    if dia not in DIAS:
+        print('Dia invalido')
+    else:
+        datos = []
+        for fila in m:
+            if fila[16] == dia:
+                datos.append(fila)
+        valores = promedios(datos, 15, range(24), 10)
+        mayor = max(valores)
+        if mayor == -1:
+            print('No hay datos para ese dia')
+        else:
+            print(f'{dia}: Mayor demanda a las {valores.index(mayor)}:00, promedio {mayor:.2f}')
+            
