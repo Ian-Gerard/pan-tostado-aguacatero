@@ -1,20 +1,31 @@
+import data_base as db
+
+
+
 def main():
-    print("greeting") #WIP
+    encabezado, m = db.leer_archivo_csv()
+    m = db.convertir_matriz(m)
+    print(f'Registros cargados: {len(m)}\n') 
+    
+    print("Hola!") 
     while True:
     # Menu interactivo para acceder a todas las funciones del programa.
-        user_input= input("""Select an option: 
+        user_input= input("""Eliga una opción: 
  _____________________________________________
 |
-|1): Peak hour traffic volume
+|1): Trafico por hora
 |
-|2): Daily Traffic volume
+|2): Trafico por dia
 |
-|3): Weather related accidents
+|3): Accidentes por clima
 |
-|4): Shared Ride Demand
+|4): Demanda de transporte
 |
-|5):Exit
+|5): Graficas
 |
+|6): Guardar reporte
+|
+|0): Salir
 |_____________________________________________: """)
         
     #Es importante que las funciones sean llamadas desde su propio archivo.
@@ -29,6 +40,16 @@ def main():
             case "4":
                 pass
             case "5":
+                pass
+            case "6":
+                pass
+            case "0":
                 print("Goodbye :)") #Rompe el while loop
                 break
+                
+            case _:
+                print("Opción invalida, intentalo de nuevo!\n")
+                
+                
+        
 main()
