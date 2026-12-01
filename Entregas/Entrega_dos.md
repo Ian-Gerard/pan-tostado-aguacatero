@@ -54,3 +54,8 @@
 | `accident_weather()` | "Arcoiris" | "Clima inválido". |
 | `ride_demand()` | "Martes" | Muestra la hora con mayor demanda promedio de los martes. |
 | `ride_demand()` | "nose" | "Día inválido". |
+| Función | Input | Expected Output |
+|---|---|---|
+| `main()` | Opción: "z" | Muestra un mensaje de "Opción inválida" y vuelve a mostrar el menú. |
+| `main()` | Opción: "e" (EXIT) | Muestra el mensaje "Vuelva Pronto" y termina el programa. |
+| Validación del CSV | Archivo sin una columna requerida | Muestra un mensaje indicando qué columna falta y evita ejecutar las funciones. |
