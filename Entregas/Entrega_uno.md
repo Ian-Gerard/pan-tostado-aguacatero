@@ -49,3 +49,7 @@ A partir de nuestro dataset, identificamos las siguientes preguntas que podemos 
 | 13 | ¿Qué relación existe entre el tráfico y la disponibilidad de estacionamiento? | `parking_analysis()` |
 | 14 | ¿Qué día tiene la mayor velocidad promedio? | `fastest_day()` |
 | 15 | ¿Qué condiciones de tráfico presentan mayores emisiones? | `emissions_by_traffic()` |
+
+**Alcance del proyecto:**
+
+Las 15 preguntas anteriores representan posibles análisis que se pueden realizar utilizando nuestro dataset. Sin embargo, para el desarrollo del algoritmo de esta entrega se describen cuatro funciones principales: `peak_hour()`, `daily_traffic_volume()`, `accident_weather()` y `ride_demand()`. Las demás funciones quedan como posibles ampliaciones del programa.
