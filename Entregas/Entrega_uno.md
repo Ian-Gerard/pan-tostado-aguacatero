@@ -49,31 +49,3 @@ A partir de nuestro dataset, identificamos las siguientes preguntas que podemos 
 | 13 | ¿Qué relación existe entre el tráfico y la disponibilidad de estacionamiento? | `parking_analysis()` |
 | 14 | ¿Qué día tiene la mayor velocidad promedio? | `fastest_day()` |
 | 15 | ¿Qué condiciones de tráfico presentan mayores emisiones? | `emissions_by_traffic()` |
-
-## 3. Requisitos del programa
-
-### Algoritmos y desarrollo
-
-1. Write the computer algorithms for the Python programs that implement each of the sections that will be included in the program.
-   - The program must be developed entirely in Python.
-
-2. Create the test plan for the program.
-
-### Requisitos técnicos
-
-The complete computer program must meet the following technical requirements:
-
-- Programming standards.
-- Use of functions.
-- Use of conditional statements.
-- Loops with `for` and `while`.
-- Reading from and writing to text files.
-- Lists/dictionaries/matrices (lists of lists).
-- Graphs.
-
-### Entrega del proyecto
-
-Create a `.zip` file that includes your program files, as well as the document describing the program, the algorithms, and the test plan.
-
-- Test cases for all the options in the program.
-- A reflection on what you learned from the problem situation.
