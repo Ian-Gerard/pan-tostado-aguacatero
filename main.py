@@ -1,5 +1,5 @@
 import data_base as db
-
+import data_analizer as dr
 
 
 def main():
@@ -32,11 +32,11 @@ def main():
     #Acción ocurrida dependiendo del input:
         match user_input:
             case "1":
-                pass
+                dr.peak_hour(m)
             case "2":
-                pass
+                dr.daily_traffic_volume(m)
             case "3":
-                pass
+                dr.accident_weather(m)
             case "4":
                 pass
             case "5":
