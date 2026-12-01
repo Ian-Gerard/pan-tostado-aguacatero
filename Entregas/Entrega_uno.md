@@ -4,6 +4,8 @@
 
 **Smart Mobility Traffic Dataset**
 
+**Fuente:** [Kaggle – Smart Mobility Traffic Dataset](https://www.kaggle.com/datasets/ziya07/smart-mobility-traffic-dataset)
+
 ### Descripción del dataset
 
 Nuestro dataset incluye información acerca de accidentes de tráfico de los años 2013 al 2015. Presenta varias variables, como las condiciones climáticas, la iluminación, el horario, entre otras, lo que nos permite analizar las características de cada accidente y encontrar patrones en ellos.
