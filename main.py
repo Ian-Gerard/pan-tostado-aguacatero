@@ -42,7 +42,7 @@ def main():
             case "5":
                 dr.graficas(m)
             case "6":
-                pass
+                dr.guarda_archivo(m)
             case "0":
                 print("Goodbye :)") #Rompe el while loop
                 break
